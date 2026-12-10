@@ -194,28 +194,27 @@
   margin-top: 28px;
 }
 
-.recent-imports table {
+.data-table {
   width: 100%;
   min-width: 850px;
   border-collapse: collapse;
 }
 
-.recent-imports th,
-.recent-imports td {
+.data-table th, .data-table td {
   padding: 14px 16px;
   text-align: left;
 }
-.recent-imports th {
+.data-table th {
   background-color: #f1f5f9;
   color: #334155;
   font-weight: 600;
 }
 
-.recent-imports td {
+.data-table td {
   border-bottom: 1px solid #e2e8f0;
 }
 
-.recent-imports tbody tr:hover {
+.data-table tbody tr:hover {
   background-color: #f8fafc;
 }
 .status {
@@ -243,4 +242,9 @@
 .table-container {
   width: 100%;
   overflow-x: auto;
+}
+.sidebar-nav a.active {
+  background-color: #eff6ff;
+  color: #2563eb;
+  font-weight: 600;
 }
